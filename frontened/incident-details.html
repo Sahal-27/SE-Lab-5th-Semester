@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incident Details - ALERT NET</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html" style="color: #2563eb; text-decoration: none;">ALERT NET</a></h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="warden-dashboard.html" class="nav-link">Dashboard</a>
+                <a href="login.html" class="nav-link">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="incident-details-section">
+        <div class="container">
+            <div class="incident-header">
+                <h1>Incident Details</h1>
+                <div class="incident-title">Theft #A001</div>
+            </div>
+
+            <div class="incident-grid">
+                <!-- Incident Information -->
+                <div class="details-card">
+                    <h2>Incident Information</h2>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <strong>Reported By</strong>
+                            <span>Anonymous</span>
+                        </div>
+                        <div class="info-item">
+                            <strong>Time</strong>
+                            <span>2023-10-27 10:30 AM</span>
+                        </div>
+                        <div class="info-item">
+                            <strong>Location</strong>
+                            <span>Hostel Room 3B, Block C</span>
+                        </div>
+                        <div class="info-item">
+                            <strong>Priority</strong>
+                            <span class="priority-badge high">High</span>
+                        </div>
+                        <div class="info-item full-width">
+                            <strong>Status</strong>
+                            <span class="status-badge unread">Unread</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Description -->
+                <div class="details-card">
+                    <h2>Description</h2>
+                    <p>A laptop was reported missing from Hostel Room 3B. The door was reportedly unlocked for a short period, and an individual was seen loitering near the hostel before the incident. Security footage review is pending.</p>
+                </div>
+
+                <!-- Actions Taken -->
+                <div class="details-card">
+                    <h2>Actions Taken</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <strong>Incident reported.</strong>
+                                <span class="timeline-meta">2023-10-27 11:00 AM - by System</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <strong>Assigned to Officer Khan.</strong>
+                                <span class="timeline-meta">2023-10-27 11:15 AM - by Qazi Salman</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <strong>Initial investigation conducted, no immediate suspects identified.</strong>
+                                <span class="timeline-meta">2023-10-27 11:45 AM - by Officer Khan</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <strong>CCTV footage requested from Block C security.</strong>
+                                <span class="timeline-meta">2023-10-27 12:30 PM - by Dr Rehmat Ullah Khattak</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comments -->
+                <div class="details-card">
+                    <h2>Comments</h2>
+                    <div class="comments-section">
+                        <div class="comment">
+                            <div class="comment-header">
+                                <strong>Qazi Salman</strong>
+                                <span class="comment-time">2023-10-27 12:00 PM</span>
+                            </div>
+                            <p>Follow up required with hostel residents for any unusual observations. Prioritize reviewing the requested CCTV footage.</p>
+                        </div>
+                        <div class="comment">
+                            <div class="comment-header">
+                                <strong>Dr Rehmat Ullah Khattak</strong>
+                                <span class="comment-time">2023-10-27 01:00 PM</span>
+                            </div>
+                            <p>Ensure all entry/exit logs for Block C are checked for the reported time frame.</p>
+                        </div>
+                    </div>
+
+                    <div class="add-comment">
+                        <h3>Add Comment</h3>
+                        <form class="comment-form">
+                            <textarea placeholder="Enter your comment..." rows="4"></textarea>
+                            <button type="submit" class="btn btn-primary">Add Comment</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">ALERTNET</div>
+                <div class="footer-copyright">
+                    © 2025 ALERT NET. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- Add this line AFTER style.css links and BEFORE script.js -->
+<script type="module" src="api.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

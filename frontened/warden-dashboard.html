@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warden Dashboard - ALERT NET</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html" style="color: #2563eb; text-decoration: none;">ALERT NET</a></h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="admin-dashboard.html" class="nav-link">Admin View</a>
+                <a href="login.html" class="nav-link">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="dashboard-section">
+        <div class="container">
+            <h1>Warden Dashboard Overview</h1>
+            
+            <div class="dashboard-grid">
+                <!-- Alerts Inbox -->
+                <div class="dashboard-card full-width">
+                    <h2>Alerts Inbox</h2>
+                    <div class="alerts-list">
+                        <div class="alert-item high-priority">
+                            <div class="alert-header">
+                                <span class="priority-badge high">High</span>
+                                <span class="alert-title">Theft - Hostel Room 3B</span>
+                                <span class="alert-time">Reported at 10:30 AM</span>
+                            </div>
+                            <div class="alert-actions">
+                                <button class="btn btn-small" onclick="assignIncident('A001')">Assign</button>
+                                <button class="btn btn-small btn-secondary" onclick="acceptIncident('A001')">Accept</button>
+                                <button class="btn btn-small btn-primary" onclick="viewDetails('A001')">Details</button>
+                            </div>
+                        </div>
+
+                        <div class="alert-item medium-priority">
+                            <div class="alert-header">
+                                <span class="priority-badge medium">Medium</span>
+                                <span class="alert-title">Harassment - Library</span>
+                                <span class="alert-time">Reported at 11:15 AM</span>
+                            </div>
+                            <div class="alert-actions">
+                                <button class="btn btn-small" onclick="assignIncident('A002')">Assign</button>
+                                <button class="btn btn-small btn-secondary" onclick="acceptIncident('A002')">Accept</button>
+                                <button class="btn btn-small btn-primary" onclick="viewDetails('A002')">Details</button>
+                            </div>
+                        </div>
+
+                        <div class="alert-item high-priority">
+                            <div class="alert-header">
+                                <span class="priority-badge high">High</span>
+                                <span class="alert-title">Vandalism - Admin Block</span>
+                                <span class="alert-time">Reported at 01:00 PM</span>
+                            </div>
+                            <div class="alert-actions">
+                                <button class="btn btn-small" onclick="assignIncident('A003')">Assign</button>
+                                <button class="btn btn-small btn-secondary" onclick="acceptIncident('A003')">Accept</button>
+                                <button class="btn btn-small btn-primary" onclick="viewDetails('A003')">Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Actions Timeline -->
+                <div class="dashboard-card">
+                    <h2>Recent Actions Timeline</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <span class="timeline-text">Incident A001 (Theft) reported.</span>
+                                <span class="timeline-meta">By System • 10:30:00 AM</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <span class="timeline-text">Qazi Salman assigned to incident A001.</span>
+                                <span class="timeline-meta">By Qazi Salman • 10:45:00 AM</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-content">
+                                <span class="timeline-text">Incident A002 (Harassment) acknowledged.</span>
+                                <span class="timeline-meta">By Dr Rehmat Ullah Khattak • 11:30:00 AM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Incident Overview -->
+                <div class="dashboard-card">
+                    <h2>Incident Overview</h2>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">12</div>
+                            <div class="stat-label">Total Incidents</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number high">5</div>
+                            <div class="stat-label">High Priority</div>
+                        </div>
+                        <div class="stat-item">
+                            <button class="btn btn-full" onclick="viewAllIncidents()">View All Incidents</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">ALERTNET</div>
+                <div class="footer-copyright">
+                    © 2025 ALERT NET. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ONLY ONE SCRIPT TAG - Remove the duplicate and the api.js line -->
+    <script src="script.js"></script>
+</body>
+</html>

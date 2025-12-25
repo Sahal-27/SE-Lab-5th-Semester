@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - ALERT NET</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html" style="color: #2563eb; text-decoration: none;">ALERT NET</a></h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="warden-dashboard.html" class="nav-link">Warden View</a>
+                <a href="login.html" class="nav-link">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="dashboard-section">
+        <div class="container">
+            <div class="dashboard-header">
+                <h1>Admin Simulation Dashboard</h1>
+                <div class="user-info">
+                    Logged in as: <strong>Dr Rehmat Ullah Khattak</strong>
+                </div>
+            </div>
+            
+            <div class="dashboard-grid">
+                <!-- Campus Map Heatmap -->
+                <div class="dashboard-card full-width">
+                    <h2>Campus Map Heatmap</h2>
+                    <div class="heatmap-controls">
+                        <select id="incidentFilter">
+                            <option>All Incident Types</option>
+                            <option>Theft</option>
+                            <option>Harassment</option>
+                            <option>Vandalism</option>
+                        </select>
+                    </div>
+                    <div class="heatmap-placeholder">
+                        <p>Simulated Incidents (Based on current filters)</p>
+                        <div class="map-visualization">
+                            <!-- This would be a real heatmap in production -->
+                            <div class="map-area"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulation Playback -->
+                <div class="dashboard-card">
+                    <h2>Simulation Playback</h2>
+                    <div class="playback-controls">
+                        <div class="control-buttons">
+                            <button class="btn btn-small btn-primary" id="playBtn">Play</button>
+                            <button class="btn btn-small btn-secondary" id="stopBtn">Stop</button>
+                        </div>
+                        <div class="speed-controls">
+                            <label>Speed:</label>
+                            <button class="speed-btn active">0.5x</button>
+                            <button class="speed-btn">1x</button>
+                            <button class="speed-btn">2x</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Performance Metrics -->
+                <div class="dashboard-card">
+                    <h2>Performance Metrics</h2>
+                    <div class="metrics-grid">
+                        <div class="metric-item">
+                            <div class="metric-value">92.5%</div>
+                            <div class="metric-label">Detection Accuracy</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">4.2 min</div>
+                            <div class="metric-label">Average Response Time</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">1.8%</div>
+                            <div class="metric-label">False Positives</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-value">98.1%</div>
+                            <div class="metric-label">Incident Resolution Rate</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="dashboard-card full-width">
+    <h2>Recent Incidents</h2>
+    <div id="adminIncidentsList" class="alerts-list">
+        <!-- Incidents will load here -->
+    </div>
+</div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">ALERTNET</div>
+                <div class="footer-links">
+                    <a href="#">Quick Links</a>
+                    <a href="#">Support</a>
+                </div>
+                <div class="footer-copyright">
+                    © 2025 ALERT NET. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ONLY ONE SCRIPT TAG - Remove the duplicate and the api.js line -->
+    <script src="script.js"></script>
+</body>
+</html>
